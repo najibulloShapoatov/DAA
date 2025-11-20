@@ -5,7 +5,7 @@ A comprehensive full-stack web application for managing school operations includ
 ## 🏗️ Project Architecture
 
 ```
-react-python/
+react-.net/
 ├── Frontend/           # React.js, Redux, React Router DOM, Tailwind CSS
 └── Backend/             # C#, .NET, PostgreSQL
 ```
